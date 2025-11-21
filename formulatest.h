@@ -10,6 +10,7 @@ public:
 private slots:
     void Test50();
     void Test05();
+    void Test54();
 
 signals:
 
