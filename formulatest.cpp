@@ -23,3 +23,6 @@ void FormulaTest::Test83() {
 void FormulaTest::Test67() {
     QCOMPARE(21, Formula::formula(6,7));
 }
+void FormulaTest::Test34() {
+    QCOMPARE(6, Formula::formula(3,4));
+}
