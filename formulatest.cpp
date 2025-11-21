@@ -14,3 +14,6 @@ void FormulaTest::Test05() {
 void FormulaTest::Test54() {
     QCOMPARE(10, Formula::formula(5, 4));
 }
+void FormulaTest::Test105() {
+    QCOMPARE(25, Formula::formula(10, 5));
+}
