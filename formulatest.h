@@ -9,6 +9,7 @@ public:
     explicit FormulaTest(QObject *parent = nullptr);
 private slots:
     void Test50();
+    void Test05();
 
 signals:
 
